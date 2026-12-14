@@ -156,6 +156,24 @@ The installer only configures tools it finds (use `--all` for all of them). In V
 
 ## Quick start
 
+### Install with your coding agent (one prompt)
+
+Paste this into Claude Code, Cursor, Codex, Copilot or Gemini CLI. Run it once, in any one tool; it sets Mnemo up for every supported tool on the machine.
+
+```
+Set up Mnemo, an MCP server, on this machine from https://github.com/valinci-007/mnemo.
+Clone it to ~/.mnemo-src and follow SETUP.md in that repo step by step.
+Set it up for every coding tool installed here (Claude Code, Cursor, Codex,
+VS Code Copilot, Gemini CLI): register the MCP server and add the rules to each one.
+If a tool I use isn't detected, tell me and offer the --all option.
+Before running install.sh, list exactly which files it will change and wait for my OK.
+Run the tests first, then the installer. Then call kb_list_tasks to check it works,
+and tell me every file changed, the backups made, and any manual step left for me,
+such as pasting the Cursor User Rules.
+```
+
+Afterwards, restart any coding tools that were already open. The installer is bash, so on Windows use WSL or Git Bash.
+
 ```bash
 git clone https://github.com/valinci-007/mnemo ~/.mnemo-src
 bash ~/.mnemo-src/install.sh
